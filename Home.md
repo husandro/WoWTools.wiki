@@ -1,1 +1,1 @@
-Welcome to the WoWTools wiki!
+欢迎来到 WoWTools wiki, WoW插件

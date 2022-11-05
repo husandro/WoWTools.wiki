@@ -1,1 +1,1 @@
-WoW插件
+World of Warcraft 插件

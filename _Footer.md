@@ -1,1 +1,1 @@
-World of Warcraft 插件
+World of Warcraft 正式服 插件

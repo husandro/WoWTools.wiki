@@ -1,4 +1,5 @@
-# 下载 https://www.curseforge.com/wow/addons/wowtools
+# 下载, 更新
+https://www.curseforge.com/wow/addons/wowtools
 审核中, 刚放上去
 
 # bbs

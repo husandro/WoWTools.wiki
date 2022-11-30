@@ -1,3 +1,6 @@
+# 下载 https://www.curseforge.com/wow/addons/wowtools
+审核中, 刚放上去
+
 # bbs
 https://bbs.nga.cn/read.php?tid=34084034
 

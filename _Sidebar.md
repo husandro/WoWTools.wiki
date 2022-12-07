@@ -1,12 +1,12 @@
 # 下载
-https://www.curseforge.com/wow/addons/wowtools
+* https://www.curseforge.com/wow/addons/wowtools
 
-https://addons.wago.io/addons/wowtools
+* https://addons.wago.io/addons/wowtools
 
 # WoWTools
-World of Warcraft 正式服 插件
+* World of Warcraft 正式服 插件
 
-<自己专用>
+* <自己专用>
 
 # 功能包含四大模块
 
@@ -21,7 +21,7 @@ World of Warcraft 正式服 插件
 # 语言跟随游戏语言
 
 # bbs
-https://bbs.nga.cn/read.php?tid=34084034
+* https://bbs.nga.cn/read.php?tid=34084034
 
 # wago.io 主页
-https://wago.io/p/husandro2
+* https://wago.io/p/husandro2

@@ -10,13 +10,13 @@ World of Warcraft 正式服 插件
 
 # 功能包含四大模块
 
-*WoWPlus: 系统功能增强
+* WoWPlus: 系统功能增强
 
-*GamePlus: 常用功能
+* GamePlus: 常用功能
 
-*Tools: 工具合集
+* Tools: 工具合集
 
-*ChatButton: 聊天按钮和常用功能
+* ChatButton: 聊天按钮和常用功能
 
 # 语言跟随游戏语言
 

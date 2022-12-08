@@ -7,14 +7,20 @@
 # 目标自已
 ![QQ截图20221208103221](https://user-images.githubusercontent.com/42209726/206416862-8b9d0b84-68c1-4fe2-9585-368c75800a61.jpg)
 
-# 野生宠物
+# 宠物
 ![QQ截图20221208103358](https://user-images.githubusercontent.com/42209726/206416938-b2a45c98-1761-4934-87eb-d0bbd45b03d4.jpg)
+
+![QQ截图20221208122003](https://user-images.githubusercontent.com/42209726/206434556-cc0a7d7b-f5a5-4ce5-88b9-e6a206f9b231.jpg)
 
 # 坐骑Buff
 ![QQ截图20221208103313](https://user-images.githubusercontent.com/42209726/206416975-bf1bb570-0fbe-4165-a279-3a14ef1dc477.jpg)
 
-# 物口
+# 物品
 ![QQ截图20221208103258](https://user-images.githubusercontent.com/42209726/206417032-126906c4-6bf3-4975-9df5-8addf4f4dfb5.jpg)
+
+![QQ截图20221208122116](https://user-images.githubusercontent.com/42209726/206434502-9c462601-5688-43d2-bc6c-c75f36a61b0a.jpg)
+
+![QQ截图20221208122116](https://user-images.githubusercontent.com/42209726/206434518-2f313b89-a484-4767-8899-0cdce54347a1.jpg)
 
 # 货币
 ![QQ截图20221208103241](https://user-images.githubusercontent.com/42209726/206417042-708b8db4-4cc4-4012-be81-3aef06c991eb.jpg)

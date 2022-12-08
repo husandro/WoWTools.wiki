@@ -25,7 +25,7 @@
 # 货币
 ![QQ截图20221208103241](https://user-images.githubusercontent.com/42209726/206417042-708b8db4-4cc4-4012-be81-3aef06c991eb.jpg)
 
-# 法术弹
+# 法术
 ![QQ截图20221208103203](https://user-images.githubusercontent.com/42209726/206417068-de689fec-5a6f-4cae-8780-2176bb3e434c.jpg)
 
 # 法术弹出框

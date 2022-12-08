@@ -26,4 +26,6 @@
 ![QQ截图20221208103043](https://user-images.githubusercontent.com/42209726/206417079-038b6234-bd6f-4bda-9ef9-3f23d91e9993.jpg)
 
 # 选项
+![QQ截图20221208110243](https://user-images.githubusercontent.com/42209726/206418404-751e1627-20a5-43e1-bd03-ec4d30bccb2a.jpg)
+
 ![QQ截图20221208110135](https://user-images.githubusercontent.com/42209726/206418125-6ae7e475-fcbb-4c69-b11f-4da891db2a54.jpg)

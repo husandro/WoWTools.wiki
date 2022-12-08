@@ -20,7 +20,7 @@
 
 ![QQ截图20221208122116](https://user-images.githubusercontent.com/42209726/206434502-9c462601-5688-43d2-bc6c-c75f36a61b0a.jpg)
 
-![QQ截图20221208122116](https://user-images.githubusercontent.com/42209726/206434518-2f313b89-a484-4767-8899-0cdce54347a1.jpg)
+![QQ截图20221208122141](https://user-images.githubusercontent.com/42209726/206434793-c7c1e7dd-3de2-44de-a7ce-21597b82888a.jpg)
 
 # 货币
 ![QQ截图20221208103241](https://user-images.githubusercontent.com/42209726/206417042-708b8db4-4cc4-4012-be81-3aef06c991eb.jpg)

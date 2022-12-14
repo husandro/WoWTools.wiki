@@ -17,7 +17,7 @@
 
 ![QQ截图20221207141332](https://user-images.githubusercontent.com/42209726/206188416-83275fa3-31a3-4d55-827b-39f579cb2c03.jpg)
 
-# 激请
+# 邀请
 ![QQ截图20221207140518](https://user-images.githubusercontent.com/42209726/206186859-bce5ad86-27de-463f-a5ab-1f69447d7f6c.jpg)
 
 # LFG

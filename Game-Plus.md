@@ -50,3 +50,14 @@
 ![QQ截图20221221124312](https://user-images.githubusercontent.com/42209726/208899006-4cd5de29-96ce-41a4-ac12-816e5169fdd3.png)
 
 ![QQ截图20221221125230](https://user-images.githubusercontent.com/42209726/208899099-2eeffaa0-d24e-4d4c-9df7-8ef50fe3389c.png)
+***
+
+# 宠物对战
+![QQ截图20221221125621](https://user-images.githubusercontent.com/42209726/208900462-bb386cc0-5dfb-4e27-bf2a-8ced2f862ddc.png)
+
+![QQ截图20221221125741](https://user-images.githubusercontent.com/42209726/208900481-7a0f3f51-6ba3-481f-823c-78e1471d4b74.png)
+
+![QQ截图20221221125903](https://user-images.githubusercontent.com/42209726/208900490-ad0fad03-fcc9-4416-b726-3646ecadcf91.png)
+
+![QQ截图20221221125916](https://user-images.githubusercontent.com/42209726/208900495-1488b16d-daa4-4d33-925c-cd1601bc70e3.png)
+***

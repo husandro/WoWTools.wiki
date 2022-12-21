@@ -73,3 +73,7 @@
 ![QQ截图20221221130715](https://user-images.githubusercontent.com/42209726/208901697-a72d8bd1-119f-4a25-b24f-e9798ba62478.png)
 ****
 
+# 隐藏NPC发言
+![QQ截图20221221130901](https://user-images.githubusercontent.com/42209726/208902121-2f69be8d-c732-44ff-b93d-f9a087a46d74.png)
+
+![QQ截图20221221130944](https://user-images.githubusercontent.com/42209726/208902132-36253cb4-46ca-4948-af22-9fc95ebd217d.png)

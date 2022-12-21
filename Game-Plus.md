@@ -29,4 +29,18 @@
 ![QQ截图20221221123005](https://user-images.githubusercontent.com/42209726/208895348-b423d31c-2ddd-433e-be5e-f4526a051d25.png)
 
 ![QQ截图20221221123139](https://user-images.githubusercontent.com/42209726/208895601-1284d330-03a6-4f59-bef5-735475914fd0.png)
+***
+
+# 打断， 驱散， 偷取 (喊话)
+![QQ截图20221221123530](https://user-images.githubusercontent.com/42209726/208896235-8097cad2-2d3f-40c5-989d-c6787a66fe51.png)
+
+![QQ截图20221221123555](https://user-images.githubusercontent.com/42209726/208896349-1db5ddbf-c91b-44d3-aa1a-8812bf8104ad.png)
+***
+
+# 物品信息
+仅支持系统背包
+![QQ截图20221221123723](https://user-images.githubusercontent.com/42209726/208896766-0be0c56d-61a5-4df9-8a11-58ba9a7a18d5.png)
+
+![QQ截图20221221123944](https://user-images.githubusercontent.com/42209726/208897065-07b98a28-79c1-4dcc-9d6c-ab7173cc3f6b.png)
+
 

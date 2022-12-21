@@ -66,3 +66,10 @@
 
 ![QQ截图20221221130210](https://user-images.githubusercontent.com/42209726/208901179-d8339772-af4f-4b29-9536-676c46b0e17c.png)
 ***
+
+# 系统信息 （fps ms）
+![QQ截图20221221130604](https://user-images.githubusercontent.com/42209726/208901603-a90aeb0f-3f53-4dbe-94aa-00692c216c67.png)
+
+![QQ截图20221221130715](https://user-images.githubusercontent.com/42209726/208901697-a72d8bd1-119f-4a25-b24f-e9798ba62478.png)
+****
+

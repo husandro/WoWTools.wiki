@@ -61,3 +61,8 @@
 
 ![QQ截图20221221125916](https://user-images.githubusercontent.com/42209726/208900495-1488b16d-daa4-4d33-925c-cd1601bc70e3.png)
 ***
+# 商人 （出售 和 购买）
+![QQ截图20221221130058](https://user-images.githubusercontent.com/42209726/208901167-df3f0c2e-62ac-437d-a2e8-09273951a56e.png)
+
+![QQ截图20221221130210](https://user-images.githubusercontent.com/42209726/208901179-d8339772-af4f-4b29-9536-676c46b0e17c.png)
+***

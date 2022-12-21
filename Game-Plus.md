@@ -6,4 +6,5 @@
 # 插件管理
 ![QQ截图20221221120953](https://user-images.githubusercontent.com/42209726/208891783-6978ebca-9506-43b0-84da-7d4fe5365410.png)
 
-![QQ截图20221221121044](https://user-images.githubusercontent.com/42209726/208891796-7b9470ae-5e0a-4b8a-bbda-f90ad0621fc6.png)
+![QQ截图20221221121044](https://user-images.githubusercontent.com/42209726/208891898-b0264ab6-f4a7-470a-a574-881089427015.png)
+

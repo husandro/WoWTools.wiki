@@ -7,8 +7,14 @@
 
 ![QQ截图20230724172345](https://github.com/husandro/WoWTools/assets/42209726/73456ffa-e25b-4630-8de9-7d1204663f33)
 ![QQ截图20230724172323](https://github.com/husandro/WoWTools/assets/42209726/769738c6-d2ff-44ef-a23d-6c0dde520001)
+***
 
+# 声望
+![QQ截图20230724174227](https://github.com/husandro/WoWTools/assets/42209726/4e00aacc-dbb7-42b6-be40-9febc3968ee2)
+***
 
+# 货币
+![QQ截图20230724174424](https://github.com/husandro/WoWTools/assets/42209726/acbdbcdf-45a5-49c5-9162-01d550299f0b)
 ***
 
 

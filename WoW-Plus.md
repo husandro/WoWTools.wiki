@@ -20,11 +20,11 @@
 # 法术 Frame
 
 * 1)
-![QQ截图20230724174619](https://github.com/husandro/WoWTools/assets/42209726/fed35653-7507-4b7b-a876-3d090f43bcd9)
-![QQ截图20230724174643](https://github.com/husandro/WoWTools/assets/42209726/6dfc74d5-fb6d-4206-af62-65d7a7085937)
+![QQ截图20230724174619](https://github.com/husandro/WoWTools/assets/42209726/ae2e4a5b-eb07-4168-ba4c-90482eb7d1de)
+![QQ截图20230724174643](https://github.com/husandro/WoWTools/assets/42209726/20dd8713-8e68-4946-ad84-19e2b050b48e)
 
 * 2)
-![QQ截图20230724174706](https://github.com/husandro/WoWTools/assets/42209726/b07e7490-c399-4968-a2ba-2d3bdada8885)
+![QQ截图20230724174706](https://github.com/husandro/WoWTools/assets/42209726/31df81ee-62c0-4196-b96c-34c7489dcf95)
 ***
 
 

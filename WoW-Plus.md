@@ -43,6 +43,22 @@
 ![QQ截图20230724181202](https://github.com/husandro/WoWTools/assets/42209726/4f64f574-087f-4551-a59b-e3f44bcb5fd0)
 ***
 
+# 收藏
+![QQ截图20230724181534](https://github.com/husandro/WoWTools/assets/42209726/db283e66-d306-4960-99d5-3d7099d31281)
+
+![QQ截图20230724181608](https://github.com/husandro/WoWTools/assets/42209726/d661f2b9-5f1d-47e4-8175-3aec06d9b033)
+
+![QQ截图20230724181955](https://github.com/husandro/WoWTools/assets/42209726/d0221ee5-deb3-4a5d-9d00-a97723581718)
+
+![QQ截图20230724181622](https://github.com/husandro/WoWTools/assets/42209726/c844c76d-54ce-4fbb-b5d0-4c93a5beda94)
+
+![QQ截图20230724181710](https://github.com/husandro/WoWTools/assets/42209726/af193c2f-3659-4096-900a-1e4096b66cc1)
+
+![QQ截图20230724181750](https://github.com/husandro/WoWTools/assets/42209726/04e0aecd-a6f2-49f9-b624-e78e05e038ca)
+
+![QQ截图20230724181634](https://github.com/husandro/WoWTools/assets/42209726/57c8be53-fefb-43d6-b45e-0bc6900ffbfe)
+***
+
 # 单位框架，团队框架
 ## 单位框架
 ![QQ截图20230724151456](https://github.com/husandro/WoWTools/assets/42209726/b104835b-3fd3-4b87-ae42-e4edc09c87f1)

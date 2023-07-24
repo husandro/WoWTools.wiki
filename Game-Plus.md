@@ -44,23 +44,17 @@
 ![QQ截图20221221124303](https://user-images.githubusercontent.com/42209726/208898987-9df16336-b670-4adb-acf6-f15945ba8c90.png)
 
 ![QQ截图20221221124312](https://user-images.githubusercontent.com/42209726/208899006-4cd5de29-96ce-41a4-ac12-816e5169fdd3.png)
-
-![QQ截图20221221125230](https://user-images.githubusercontent.com/42209726/208899099-2eeffaa0-d24e-4d4c-9df7-8ef50fe3389c.png)
 ***
 
 # 插件管理
 ![QQ截图20221221120953](https://user-images.githubusercontent.com/42209726/208891783-6978ebca-9506-43b0-84da-7d4fe5365410.png)
 
 ![QQ截图20230724192814](https://github.com/husandro/WoWTools/assets/42209726/301921ff-a551-4ab2-b5cc-ffab65eb08ff)
-
-![QQ截图20221221121044](https://user-images.githubusercontent.com/42209726/208891898-b0264ab6-f4a7-470a-a574-881089427015.png)
 ***
 
 
 # 打断， 驱散， 偷取 (喊话)
 ![QQ截图20221221123530](https://user-images.githubusercontent.com/42209726/208896235-8097cad2-2d3f-40c5-989d-c6787a66fe51.png)
-
-![QQ截图20221221123555](https://user-images.githubusercontent.com/42209726/208896349-1db5ddbf-c91b-44d3-aa1a-8812bf8104ad.png)
 ***
 
 # 节日
@@ -72,8 +66,6 @@
 
 # 镶嵌宝石
 ![QQ截图20221221120552](https://user-images.githubusercontent.com/42209726/208891082-603dff77-2256-4945-8a50-fdedc8c34f38.png)
-
-![QQ截图20221221120734](https://user-images.githubusercontent.com/42209726/208891237-0c991502-fa40-4057-b94e-28ba99615c49.png)
 ***
 
 
@@ -88,8 +80,6 @@
 ![QQ截图20221221130901](https://user-images.githubusercontent.com/42209726/208902121-2f69be8d-c732-44ff-b93d-f9a087a46d74.png)
 
 ![QQ截图20221221130944](https://user-images.githubusercontent.com/42209726/208902132-36253cb4-46ca-4948-af22-9fc95ebd217d.png)
-
-![QQ截图20221221131022](https://user-images.githubusercontent.com/42209726/208902281-c5fa72e1-b130-4885-bff8-48bfc5ab465d.png)
 ***
 
 

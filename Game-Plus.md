@@ -1,16 +1,5 @@
-# 镶嵌宝石
-![QQ截图20221221120552](https://user-images.githubusercontent.com/42209726/208891082-603dff77-2256-4945-8a50-fdedc8c34f38.png)
-
-![QQ截图20221221120734](https://user-images.githubusercontent.com/42209726/208891237-0c991502-fa40-4057-b94e-28ba99615c49.png)
-***
-
-# 插件管理
-![QQ截图20221221120953](https://user-images.githubusercontent.com/42209726/208891783-6978ebca-9506-43b0-84da-7d4fe5365410.png)
-
-![QQ截图20230724192814](https://github.com/husandro/WoWTools/assets/42209726/301921ff-a551-4ab2-b5cc-ffab65eb08ff)
-
-![QQ截图20221221121044](https://user-images.githubusercontent.com/42209726/208891898-b0264ab6-f4a7-470a-a574-881089427015.png)
-***
+# 模块
+![QQ截图20230724192956](https://github.com/husandro/WoWTools/assets/42209726/42a1544f-ff7f-4ccf-849d-4292b91a1cf2)
 
 # 对话和任务
 ![QQ截图20221221121947](https://user-images.githubusercontent.com/42209726/208894022-428a8aba-ec92-4bc8-be98-8d559a3fd687.png)
@@ -30,16 +19,20 @@
 ![QQ截图20221221181437](https://user-images.githubusercontent.com/42209726/208970457-74e466eb-ff10-4ee3-aef0-ee1fd8fc2b6f.png)
 ***
 
-# 节日
-![QQ截图20221221123005](https://user-images.githubusercontent.com/42209726/208895348-b423d31c-2ddd-433e-be5e-f4526a051d25.png)
+# 商人 （出售 和 购买）
+![QQ截图20221221130058](https://user-images.githubusercontent.com/42209726/208901167-df3f0c2e-62ac-437d-a2e8-09273951a56e.png)
 
-![QQ截图20221221123139](https://user-images.githubusercontent.com/42209726/208895601-1284d330-03a6-4f59-bef5-735475914fd0.png)
+![QQ截图20221221130210](https://user-images.githubusercontent.com/42209726/208901179-d8339772-af4f-4b29-9536-676c46b0e17c.png)
 ***
 
-# 打断， 驱散， 偷取 (喊话)
-![QQ截图20221221123530](https://user-images.githubusercontent.com/42209726/208896235-8097cad2-2d3f-40c5-989d-c6787a66fe51.png)
+# 宠物对战
+![QQ截图20221221125621](https://user-images.githubusercontent.com/42209726/208900462-bb386cc0-5dfb-4e27-bf2a-8ced2f862ddc.png)
 
-![QQ截图20221221123555](https://user-images.githubusercontent.com/42209726/208896349-1db5ddbf-c91b-44d3-aa1a-8812bf8104ad.png)
+![QQ截图20221221125741](https://user-images.githubusercontent.com/42209726/208900481-7a0f3f51-6ba3-481f-823c-78e1471d4b74.png)
+
+![QQ截图20221221125903](https://user-images.githubusercontent.com/42209726/208900490-ad0fad03-fcc9-4416-b726-3646ecadcf91.png)
+
+![QQ截图20221221125916](https://user-images.githubusercontent.com/42209726/208900495-1488b16d-daa4-4d33-925c-cd1601bc70e3.png)
 ***
 
 # 物品信息
@@ -57,20 +50,35 @@
 ![QQ截图20221221125230](https://user-images.githubusercontent.com/42209726/208899099-2eeffaa0-d24e-4d4c-9df7-8ef50fe3389c.png)
 ***
 
-# 宠物对战
-![QQ截图20221221125621](https://user-images.githubusercontent.com/42209726/208900462-bb386cc0-5dfb-4e27-bf2a-8ced2f862ddc.png)
+# 插件管理
+![QQ截图20221221120953](https://user-images.githubusercontent.com/42209726/208891783-6978ebca-9506-43b0-84da-7d4fe5365410.png)
 
-![QQ截图20221221125741](https://user-images.githubusercontent.com/42209726/208900481-7a0f3f51-6ba3-481f-823c-78e1471d4b74.png)
+![QQ截图20230724192814](https://github.com/husandro/WoWTools/assets/42209726/301921ff-a551-4ab2-b5cc-ffab65eb08ff)
 
-![QQ截图20221221125903](https://user-images.githubusercontent.com/42209726/208900490-ad0fad03-fcc9-4416-b726-3646ecadcf91.png)
-
-![QQ截图20221221125916](https://user-images.githubusercontent.com/42209726/208900495-1488b16d-daa4-4d33-925c-cd1601bc70e3.png)
+![QQ截图20221221121044](https://user-images.githubusercontent.com/42209726/208891898-b0264ab6-f4a7-470a-a574-881089427015.png)
 ***
-# 商人 （出售 和 购买）
-![QQ截图20221221130058](https://user-images.githubusercontent.com/42209726/208901167-df3f0c2e-62ac-437d-a2e8-09273951a56e.png)
 
-![QQ截图20221221130210](https://user-images.githubusercontent.com/42209726/208901179-d8339772-af4f-4b29-9536-676c46b0e17c.png)
+
+# 打断， 驱散， 偷取 (喊话)
+![QQ截图20221221123530](https://user-images.githubusercontent.com/42209726/208896235-8097cad2-2d3f-40c5-989d-c6787a66fe51.png)
+
+![QQ截图20221221123555](https://user-images.githubusercontent.com/42209726/208896349-1db5ddbf-c91b-44d3-aa1a-8812bf8104ad.png)
 ***
+
+# 节日
+![QQ截图20221221123005](https://user-images.githubusercontent.com/42209726/208895348-b423d31c-2ddd-433e-be5e-f4526a051d25.png)
+
+![QQ截图20221221123139](https://user-images.githubusercontent.com/42209726/208895601-1284d330-03a6-4f59-bef5-735475914fd0.png)
+***
+
+
+# 镶嵌宝石
+![QQ截图20221221120552](https://user-images.githubusercontent.com/42209726/208891082-603dff77-2256-4945-8a50-fdedc8c34f38.png)
+
+![QQ截图20221221120734](https://user-images.githubusercontent.com/42209726/208891237-0c991502-fa40-4057-b94e-28ba99615c49.png)
+***
+
+
 
 # 系统信息 （fps ms）
 ![QQ截图20221221130604](https://user-images.githubusercontent.com/42209726/208901603-a90aeb0f-3f53-4dbe-94aa-00692c216c67.png)

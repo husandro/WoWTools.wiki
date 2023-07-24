@@ -91,6 +91,8 @@
 
 ![QQ截图20230724103218](https://github.com/husandro/WoWTools/assets/42209726/a6c2ba92-c3b6-4b62-9bc1-5f29143120b5)
 
-![QQ截图20230724103709](https://github.com/husandro/WoWTools/assets/42209726/096d5620-8c29-4654-9c80-3f819dcb5b49)
+![QQ截图20230724103709](https://github.com/husandro/WoWTools/assets/42209726/142aa583-c221-467f-a6ac-e76be285b24a)
+
+![QQ截图20230724163721](https://github.com/husandro/WoWTools/assets/42209726/5fa3ef0c-8db5-44d6-a5e3-fe1470919c41)
 
 ![QQ截图20230724102350](https://github.com/husandro/WoWTools/assets/42209726/486471ef-f9f0-4a8f-a421-1c86bac79c2e)

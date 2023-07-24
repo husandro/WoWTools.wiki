@@ -79,3 +79,10 @@
 ## 团队框架
 ![QQ截图20230724162352](https://github.com/husandro/WoWTools/assets/42209726/0d9b4eb2-3eec-42b2-965a-9cd0d0311239)
 ***
+
+## 好友列表
+![QQ截图20230724182637](https://github.com/husandro/WoWTools/assets/42209726/46d36e3e-5db4-48b6-99a7-e0467d4dcfa0)
+
+![QQ截图20230724182946](https://github.com/husandro/WoWTools/assets/42209726/e9584645-34a1-444f-964c-731b9e422959)
+
+![QQ截图20230724182646](https://github.com/husandro/WoWTools/assets/42209726/a83ac24e-7909-4bf5-9afb-e53d30cbc81a)

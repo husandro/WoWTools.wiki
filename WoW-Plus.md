@@ -104,5 +104,10 @@
 
 # 史诗钥石地下城
 ![QQ截图20230724184101](https://github.com/husandro/WoWTools/assets/42209726/8cba9948-e23b-4df6-8b3e-d65ea0442bd2)
+***
 
+# 邮件
+![QQ截图20230724184930](https://github.com/husandro/WoWTools/assets/42209726/afcf23ff-0db6-4d90-847b-232faa9dcc42)
 
+![QQ截图20230724185058](https://github.com/husandro/WoWTools/assets/42209726/24d19f8a-d54b-4ff5-b64c-fe39beee299b)
+***

@@ -68,7 +68,9 @@
 ![QQ截图20221221120552](https://user-images.githubusercontent.com/42209726/208891082-603dff77-2256-4945-8a50-fdedc8c34f38.png)
 ***
 
-
+# 颜色选择器增强
+![QQ截图20230724193721](https://github.com/husandro/WoWTools/assets/42209726/a64d7b2c-d54b-4514-9cb7-8bf9e52a65f8)
+***
 
 # 系统信息 （fps ms）
 ![QQ截图20221221130604](https://user-images.githubusercontent.com/42209726/208901603-a90aeb0f-3f53-4dbe-94aa-00692c216c67.png)

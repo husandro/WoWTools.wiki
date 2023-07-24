@@ -27,10 +27,11 @@
 ![QQ截图20230724174706](https://github.com/husandro/WoWTools/assets/42209726/31df81ee-62c0-4196-b96c-34c7489dcf95)
 ***
 
-
+# 目标追踪栏
+![QQ截图20230724175804](https://github.com/husandro/WoWTools/assets/42209726/375077b4-30fe-459d-a9a8-1f7122fa8042)
+***
 
 # 单位框架，团队框架
-
 ## 单位框架
 
 ![QQ截图20230724151456](https://github.com/husandro/WoWTools/assets/42209726/b104835b-3fd3-4b87-ae42-e4edc09c87f1)

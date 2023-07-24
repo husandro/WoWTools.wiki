@@ -92,6 +92,10 @@
 ![QQ截图20230724194202](https://github.com/husandro/WoWTools/assets/42209726/a5eba614-7319-419f-94f9-32ae1134f830)
 
 ![QQ截图20230724194314](https://github.com/husandro/WoWTools/assets/42209726/2f0e1a9a-5853-4ab1-b4b2-1da9bf22196a)
+
+![QQ截图20230724194403](https://github.com/husandro/WoWTools/assets/42209726/0cca7085-3eec-41e6-8a84-952be776d625)
+
+![QQ截图20230724194439](https://github.com/husandro/WoWTools/assets/42209726/b9459b78-ceb5-4678-9ba1-0cf470140b93)
 ***
 
 # 隐藏NPC发言

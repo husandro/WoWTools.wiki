@@ -17,6 +17,16 @@
 ![QQ截图20230724174424](https://github.com/husandro/WoWTools/assets/42209726/acbdbcdf-45a5-49c5-9162-01d550299f0b)
 ***
 
+# 法术 Frame
+
+* 1)
+![QQ截图20230724174619](https://github.com/husandro/WoWTools/assets/42209726/fed35653-7507-4b7b-a876-3d090f43bcd9)
+![QQ截图20230724174643](https://github.com/husandro/WoWTools/assets/42209726/6dfc74d5-fb6d-4206-af62-65d7a7085937)
+
+* 2)
+![QQ截图20230724174706](https://github.com/husandro/WoWTools/assets/42209726/b07e7490-c399-4968-a2ba-2d3bdada8885)
+***
+
 
 
 # 单位框架，团队框架

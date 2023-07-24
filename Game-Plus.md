@@ -73,8 +73,26 @@
 ***
 
 # 系统信息 （fps ms）
-![QQ截图20221221130604](https://user-images.githubusercontent.com/42209726/208901603-a90aeb0f-3f53-4dbe-94aa-00692c216c67.png)
+![QQ截图20230724193833](https://github.com/husandro/WoWTools/assets/42209726/87708613-65ee-4f57-8480-68af66774047)
+
+![QQ截图20230724193933](https://github.com/husandro/WoWTools/assets/42209726/b1fc1ac7-7ac7-4fa2-b988-804e117c7c82)
 ****
+
+# Tools
+![QQ截图20230724193833](https://github.com/husandro/WoWTools/assets/42209726/eb38df30-1abd-468c-9b5b-e369526bcd23)
+
+![QQ截图20230724194026](https://github.com/husandro/WoWTools/assets/42209726/c86998b0-dd4a-4d12-b7e8-173b5de86095)
+
+![QQ截图20230724194038](https://github.com/husandro/WoWTools/assets/42209726/27dae782-8a13-45cb-85d6-92a533c70b3d)
+
+![QQ截图20230724194136](https://github.com/husandro/WoWTools/assets/42209726/c9c18b44-173b-4f4f-8cab-c97d7695ed1d)
+
+![QQ截图20230724194145](https://github.com/husandro/WoWTools/assets/42209726/2e37e7e1-3c07-4be7-8e7a-41f227f70447)
+
+![QQ截图20230724194202](https://github.com/husandro/WoWTools/assets/42209726/a5eba614-7319-419f-94f9-32ae1134f830)
+
+![QQ截图20230724194314](https://github.com/husandro/WoWTools/assets/42209726/2f0e1a9a-5853-4ab1-b4b2-1da9bf22196a)
+***
 
 # 隐藏NPC发言
 ![QQ截图20221221130901](https://user-images.githubusercontent.com/42209726/208902121-2f69be8d-c732-44ff-b93d-f9a087a46d74.png)

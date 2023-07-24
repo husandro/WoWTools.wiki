@@ -31,8 +31,6 @@
 ![QQ截图20221221125741](https://user-images.githubusercontent.com/42209726/208900481-7a0f3f51-6ba3-481f-823c-78e1471d4b74.png)
 
 ![QQ截图20221221125903](https://user-images.githubusercontent.com/42209726/208900490-ad0fad03-fcc9-4416-b726-3646ecadcf91.png)
-
-![QQ截图20221221125916](https://user-images.githubusercontent.com/42209726/208900495-1488b16d-daa4-4d33-925c-cd1601bc70e3.png)
 ***
 
 # 物品信息

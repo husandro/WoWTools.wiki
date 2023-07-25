@@ -2,14 +2,14 @@
 ![QQ截图20230724192956](https://github.com/husandro/WoWTools/assets/42209726/42a1544f-ff7f-4ccf-849d-4292b91a1cf2)
 
 # 对话和任务
-![QQ截图20221221121947](https://user-images.githubusercontent.com/42209726/208894022-428a8aba-ec92-4bc8-be98-8d559a3fd687.png)
-
+***
 ## 对话
 ![QQ截图20221221121444](https://user-images.githubusercontent.com/42209726/208893062-fdeb124f-ee59-49f2-9c84-a9828df3b84d.png)
 
 ![QQ截图20221221121633](https://user-images.githubusercontent.com/42209726/208893084-b39d79ac-547d-40e1-a9a8-769027ebb630.png)
 
 ![QQ截图20221221121713](https://user-images.githubusercontent.com/42209726/208893090-ad2e78c9-29b0-4095-a18f-62b01bf8a025.png)
+***
 
 ## 任务
 ![QQ截图20221221121516](https://user-images.githubusercontent.com/42209726/208894131-ab9d975b-a185-47a7-8862-a58791f5f404.png)

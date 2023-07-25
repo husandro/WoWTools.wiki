@@ -75,7 +75,7 @@
 
 ![QQ截图20230725130352](https://github.com/husandro/WoWTools/assets/42209726/7bbda3f2-6577-44e0-8fe9-4240e3876d9e)
 
-![QQ截图20230725131454](https://github.com/husandro/WoWTools/assets/42209726/821bf5f3-86a6-466a-8ae2-ee4ecb0ae563)
+![QQ截图20230725131454](https://github.com/husandro/WoWTools/assets/42209726/af3bab88-6a04-46dd-8b8b-58f4a349ad2c)
 ***
 
 # 小地图

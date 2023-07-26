@@ -67,6 +67,8 @@
 # 好友列表
 ![QQ截图20230724182637](https://github.com/husandro/WoWTools/assets/42209726/46d36e3e-5db4-48b6-99a7-e0467d4dcfa0)
 
+![QQ截图20230726094917](https://github.com/husandro/WoWTools/assets/42209726/0134b5ff-6a49-406e-a7b1-88db11ea58ce)
+
 ![QQ截图20230724182946](https://github.com/husandro/WoWTools/assets/42209726/e9584645-34a1-444f-964c-731b9e422959)
 
 ![QQ截图20230724183858](https://github.com/husandro/WoWTools/assets/42209726/1b71bb02-81cf-4d6c-8536-821f040e889e)

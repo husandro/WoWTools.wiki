@@ -11,7 +11,7 @@
 ![QQ截图20230315174314](https://user-images.githubusercontent.com/42209726/225380171-a4b55df9-7df4-424e-910a-d2dd687efe07.png)
 
 # 标记
-![QQ截图20221207102529](https://user-images.githubusercontent.com/42209726/206141583-ab6c6f93-7787-4647-bf3b-7be63140f390.jpg)
+![QQ截图20240122174959](https://github.com/husandro/WoWTools/assets/42209726/c2434513-072c-4118-96b0-9e847f25c151)
 
 ![QQ截图20221207102158](https://user-images.githubusercontent.com/42209726/206141652-cececee3-880f-437f-a78e-45bc7c9c51ff.jpg)
 

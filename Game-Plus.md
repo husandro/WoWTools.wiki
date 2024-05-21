@@ -65,6 +65,14 @@
 
 
 # 镶嵌宝石
+![QQ截图20240521141657](https://github.com/husandro/WoWTools/assets/42209726/2fe67e3f-339a-4353-ae16-24f40b6e2cd6)
+
+![QQ截图20240519154750](https://github.com/husandro/WoWTools/assets/42209726/353fa049-4709-408f-8a28-889cb76d1e3e)
+
+![QQ截图20240521141545](https://github.com/husandro/WoWTools/assets/42209726/50a8a6d0-bb02-4ec2-ad4f-6ac80b07c683)
+
+![QQ截图20240521141604](https://github.com/husandro/WoWTools/assets/42209726/4dc0f4c8-6ca5-4b98-b234-97136e98b298)
+
 ![QQ截图20221221120552](https://user-images.githubusercontent.com/42209726/208891082-603dff77-2256-4945-8a50-fdedc8c34f38.png)
 ***
 

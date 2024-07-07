@@ -41,6 +41,7 @@
 > ### <https://www.curseforge.com/wow/addons/wowtoolschinese>
 >
 > ### <https://addons.wago.io/addons/wowtools-chinese>
+> ### <https://github.com/husandro/WoWTools_Chinese>
 
 ## WIKI
 >

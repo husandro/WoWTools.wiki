@@ -16,4 +16,15 @@
 # 炉石
 ![1](https://github.com/user-attachments/assets/821410a3-e229-4eed-afb6-37abde8709c3)
 
+![1a](https://github.com/user-attachments/assets/5fc26cbb-bda7-42ad-9b25-c58968fc5528)
+
+![2](https://github.com/user-attachments/assets/a5145505-6845-4285-8510-c7c6fe8283d8)
+***
+
+# 法师传送门
+仅限法师
+![QQ20240901-094754](https://github.com/user-attachments/assets/3f9c9204-e81b-4c70-b3b2-e5d3ebf2d0c1)
+
+![QQ20240901-094731](https://github.com/user-attachments/assets/ab20ae51-9a7a-4b16-a0f7-6c12754f6cc1)
+
 ![1a](https://github.com/user-attachments/assets/df3b6f0a-59b9-4444-bf2e-2be1d902b733)

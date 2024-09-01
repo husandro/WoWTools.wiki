@@ -9,3 +9,8 @@
 
 ![1b](https://github.com/user-attachments/assets/c3f6e2e8-606d-445c-95a0-50362782b4a2)
 ***
+
+# 炉石
+![1](https://github.com/user-attachments/assets/821410a3-e229-4eed-afb6-37abde8709c3)
+
+![1a](https://github.com/user-attachments/assets/df3b6f0a-59b9-4444-bf2e-2be1d902b733)

@@ -16,8 +16,12 @@
 # 炉石
 ![1](https://github.com/user-attachments/assets/c3897762-8d28-435f-b19a-6b81cf6168b4)
 
-![1a](https://github.com/user-attachments/assets/5fc26cbb-bda7-42ad-9b25-c58968fc5528)
+![2](https://github.com/user-attachments/assets/bd345d9f-f86a-4e2e-b423-650f5ae7ca92)
 
+![1a](https://github.com/user-attachments/assets/5fc26cbb-bda7-42ad-9b25-c58968fc5528)
+***
+
+# 玩具
 ![2](https://github.com/user-attachments/assets/a5145505-6845-4285-8510-c7c6fe8283d8)
 ***
 

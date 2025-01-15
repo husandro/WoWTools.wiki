@@ -14,7 +14,7 @@
 ***
 
 # 炉石
-![1](https://github.com/user-attachments/assets/821410a3-e229-4eed-afb6-37abde8709c3)
+![1](https://github.com/user-attachments/assets/c3897762-8d28-435f-b19a-6b81cf6168b4)
 
 ![1a](https://github.com/user-attachments/assets/5fc26cbb-bda7-42ad-9b25-c58968fc5528)
 
